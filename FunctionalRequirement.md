@@ -1,15 +1,27 @@
 # Requirement
 
-<ol>
-    <li>User can start, pause, and end a focus session.</li>
-    <li>The device will classify certain behaviours as distraction. (I'm not sure how exactly)</li>
-    <li>The device will track the duration and the number of distractions.</li>
-    <li>The device will buzz/alert if distraction is detected.</li>
-    <li>The device will display current state(focused, distracted, paused).</li>
-</ol>
+## Camera functionalities
 
 <ol>
-  <li>User can access to data after a focus session.</li>
-  <li>User can be able to see the feedback through the dashboard</li>
+    <li>Display a real-time camera preview on the LCD.</li>
+    <li>Capture a photograph using a physical shutter button.</li>
+    <li>Save a photograph using JPEG format.</li>
+    <li>Capture photograph with flashlight.</li>
+    <li>Display captured photograph for a brief second after capturing. </li>
 </ol>
 
+## Gallery
+
+<ol>
+  <li>Captured photograph is stored on SD card.</li>
+  <li>User can view and navigate through previously captured photos.</li>
+  <li>Record metadata, including timestamp and resolution.</li>
+  <li>User can edit pictures with built-in filters.</li>
+</ol>
+
+## IoT functionalities
+
+<ol>
+  <li>Camera will connect to Wi-Fi.</li>
+  <li>Provide web interface for viewing and downloading captured photographs.</li>
+</ol>
