@@ -1,0 +1,33 @@
+# ESP-IDF generated files
+/build/
+/managed_components/
+/sdkconfig
+/sdkconfig.old
+/sdkconfig.backup
+
+# Machine-specific IDE settings
+/.vscode/settings.json
+/.vscode/ipch/
+/.vscode/browse.VC.db*
+
+# Generated modernization runtime
+/.github/modernize/.runtime/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Temporary files
+*.log
+*.tmp
+*.swp
+
+# Secrets
+.env
+.env.*
+!.env.example
