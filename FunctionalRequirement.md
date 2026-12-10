@@ -24,6 +24,6 @@
 <ol>
   <li>Camera will connect to Wi-Fi.</li>
   <li>Provide web interface for viewing and downloading captured photographs.</li>
-  <li>Provide a webapp where user can see their analityics about the studying session</li>
+  <li>Provide a webapp where user can see his image</li>
 
 </ol>
