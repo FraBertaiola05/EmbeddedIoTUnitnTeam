@@ -11,4 +11,5 @@ idf_component_register(
         esp_adc
         esp_mm
         esp_driver_ledc
+        esp_timer
 )
