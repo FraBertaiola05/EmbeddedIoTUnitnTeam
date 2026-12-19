@@ -1,5 +1,5 @@
 idf_component_register(
-    SRCS "mini_camera.c"
+    SRCS "main.c"
     INCLUDE_DIRS "."
     REQUIRES
         fatfs
