@@ -9,6 +9,7 @@
 /.vscode/settings.json
 /.vscode/ipch/
 /.vscode/browse.VC.db*
+/.zed/
 
 # Generated modernization runtime
 /.github/modernize/.runtime/
@@ -31,3 +32,6 @@ venv/
 .env
 .env.*
 !.env.example
+
+# Clangd
+.clangd
